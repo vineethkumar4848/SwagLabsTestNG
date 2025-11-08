@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="13" passed="13" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-04T09:26:37 IST" name="Default suite" finished-at="2025-11-04T09:26:58 IST" duration-ms="20599">
+    <groups>
+    </groups>
+    <test started-at="2025-11-04T09:26:37 IST" name="Default test" finished-at="2025-11-04T09:26:58 IST" duration-ms="20599">
+      <class name="SwagLabs.SauceDemo">
+        <test-method signature="OpenBrowser()[pri:1, instance:SwagLabs.SauceDemo@1ddf84b8]" started-at="2025-11-04T09:26:37 IST" name="OpenBrowser" finished-at="2025-11-04T09:26:40 IST" duration-ms="2241" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- OpenBrowser -->
+        <test-method signature="LaunchApp()[pri:2, instance:SwagLabs.SauceDemo@1ddf84b8]" started-at="2025-11-04T09:26:40 IST" name="LaunchApp" finished-at="2025-11-04T09:26:56 IST" duration-ms="16720" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LaunchApp -->
+        <test-method signature="Login()[pri:3, instance:SwagLabs.SauceDemo@1ddf84b8]" started-at="2025-11-04T09:26:56 IST" name="Login" finished-at="2025-11-04T09:26:57 IST" duration-ms="362" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method signature="AddtoCart()[pri:4, instance:SwagLabs.SauceDemo@1ddf84b8]" started-at="2025-11-04T09:26:57 IST" name="AddtoCart" finished-at="2025-11-04T09:26:57 IST" duration-ms="134" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AddtoCart -->
+        <test-method signature="Remove()[pri:5, instance:SwagLabs.SauceDemo@1ddf84b8]" started-at="2025-11-04T09:26:57 IST" name="Remove" finished-at="2025-11-04T09:26:57 IST" duration-ms="60" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Remove -->
+        <test-method signature="addcart()[pri:6, instance:SwagLabs.SauceDemo@1ddf84b8]" started-at="2025-11-04T09:26:57 IST" name="addcart" finished-at="2025-11-04T09:26:57 IST" duration-ms="104" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addcart -->
+        <test-method signature="viewcart()[pri:7, instance:SwagLabs.SauceDemo@1ddf84b8]" started-at="2025-11-04T09:26:57 IST" name="viewcart" finished-at="2025-11-04T09:26:57 IST" duration-ms="91" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- viewcart -->
+        <test-method signature="continueshopping()[pri:8, instance:SwagLabs.SauceDemo@1ddf84b8]" started-at="2025-11-04T09:26:57 IST" name="continueshopping" finished-at="2025-11-04T09:26:57 IST" duration-ms="91" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- continueshopping -->
+        <test-method signature="view_cart()[pri:9, instance:SwagLabs.SauceDemo@1ddf84b8]" started-at="2025-11-04T09:26:57 IST" name="view_cart" finished-at="2025-11-04T09:26:57 IST" duration-ms="83" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- view_cart -->
+        <test-method signature="checkout()[pri:10, instance:SwagLabs.SauceDemo@1ddf84b8]" started-at="2025-11-04T09:26:57 IST" name="checkout" finished-at="2025-11-04T09:26:57 IST" duration-ms="105" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkout -->
+        <test-method signature="checkoutinformation()[pri:11, instance:SwagLabs.SauceDemo@1ddf84b8]" started-at="2025-11-04T09:26:57 IST" name="checkoutinformation" finished-at="2025-11-04T09:26:58 IST" duration-ms="347" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkoutinformation -->
+        <test-method signature="overview()[pri:12, instance:SwagLabs.SauceDemo@1ddf84b8]" started-at="2025-11-04T09:26:58 IST" name="overview" finished-at="2025-11-04T09:26:58 IST" duration-ms="102" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- overview -->
+        <test-method signature="checkoutcomplete()[pri:13, instance:SwagLabs.SauceDemo@1ddf84b8]" started-at="2025-11-04T09:26:58 IST" name="checkoutcomplete" finished-at="2025-11-04T09:26:58 IST" duration-ms="82" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkoutcomplete -->
+      </class> <!-- SwagLabs.SauceDemo -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
